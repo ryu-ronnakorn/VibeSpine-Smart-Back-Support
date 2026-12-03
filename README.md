@@ -115,4 +115,4 @@ Team project with Team **I_KARE** (Startup Thailand League 2026).
 
 ## 📜 License
 
-[MIT](LICENSE)
+© 2026 Team I_KARE. All rights reserved.
