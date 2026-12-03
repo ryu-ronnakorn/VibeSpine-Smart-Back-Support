@@ -68,7 +68,7 @@ flowchart LR
 - **Firmware:** C/C++ (Arduino or ESP-IDF)
 - **Sensor fusion:** complementary filter (accel + gyro) → pitch angle
 - **Communication:** BLE GATT service (posture angle, slouch events, battery)
-- **App:** <!-- TODO: e.g. Flutter / MIT App Inventor / React Native -->
+- **App:** companion app concept (screen mockups in the Design Concept section above)
 
 ## 🔄 Working Principle
 
@@ -103,7 +103,11 @@ flowchart LR
 
 ## 👨‍💻 My Contribution
 
-<!-- TODO: be specific — e.g. "came up with the concept, defined requirements, drew the architecture, selected components" — and mention teammates if this was a team project -->
+Team project with Team **I_KARE** (Startup Thailand League 2026).
+
+- Made the final decisions on the product features, design and technical approach for the team
+- Researched and proposed solutions when the team got stuck on design or technical problems
+- Pitched VibeSpine with the team at the regional round
 
 ## 📄 Project Status
 
