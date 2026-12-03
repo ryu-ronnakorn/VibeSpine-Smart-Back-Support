@@ -25,6 +25,21 @@ VibeSpine is a small device worn on the upper back (clip-on or in a strap). It:
 - Run all day on a small rechargeable battery
 - Show posture trends in a simple mobile app
 
+## 🎨 Design Concept
+
+Concept renders from the team **I_KARE** pitch deck (Startup Thailand League 2026, regional pitching). These are design visuals, not photos of a built prototype.
+
+![VibeSpine product concept](assets/product-render.jpg)
+*Product concept: lumbar support with companion app*
+
+| | |
+|---|---|
+| ![Layer design](assets/layer-design.jpg) | ![Neck band](assets/neck-band.jpg) |
+| *Planned layer stack: spandex shell, hook-and-eye closure, tension liner, TPU airbag, bamboo-carbon lining, 3D spacer mesh* | *Neck band variant: detect posture and alert with vibration* |
+
+![App screens](assets/app-screens.jpg)
+*Companion app screens (concept)*
+
 ## ⚙️ System Architecture
 
 ```mermaid
